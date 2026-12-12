@@ -8,4 +8,4 @@ move -10 steps
 1f right key pressed? then
 move 10 steps
 loop
-Thats what you make. [Next Step!](KTWNumberMod.github.io/edu/lessons1/steps/step2.md)
+Thats what you make. [Next Step!](ktwnumbermod.github.io/edu/lessons/1/steps/step2.md)
