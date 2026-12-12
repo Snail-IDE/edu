@@ -8,4 +8,4 @@ change y by -10
 hide
 if touching numberblock ktw then
 hide
-[Next step!](KTWNumberMod.github.io/edu/lessons1/steps/step4.md)
+[Next step!](https://KTWNumberMod.github.io/edu/lessons1/steps/step4.md)
