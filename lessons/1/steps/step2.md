@@ -2,4 +2,4 @@
 This are the sprites you need.
 - NumberBlock KTW
 - Snail
-[Next Step!](ktwnumbermod.github.io/edu/lessons/1/steps/step3.md)
+[Next Step!](https://ktwnumbermod.github.io/edu/lessons/1/steps/step3.md)
