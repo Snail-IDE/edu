@@ -1,17 +1,17 @@
-# Snail IDE Education
+# KTWNumberMod Education
 
-Learn to code in Snail IDE with fun and interactive lessons!
+Learn to code in KTWNumberMod with fun and interactive lessons!
 
-## Welcome to Snail IDE Education!
+## Welcome to KTWNumberMod Education!
 
-These lessons will teach using the Snail IDE ui up to creating your own extensions.
+These lessons will teach using the ui up to creating your own extensions.
 
-## Why Learn Snail IDE?
+## Why Learn KTWNumberMod?
 
-Snail IDE is a visual blocked based language that is built off PenguinMod. It can be used as a programming language or a tool to help you learn other programming languages. It even has AI tools such as ChatGPT which can be used without an OpenAi account to create even cooler projects.
+KTWNumberMod is a visual blocked based language that is built off Snail IDE. It can be used as a programming language or a tool to help you learn other programming languages. It even has AI tools such as ChatGPT which can be used without an OpenAi account to create even cooler projects. It has bugfixes, new features and more.
 
 ## Get Started!
 
 Ready to embark on your coding journey? Click the button below to start your first lesson!
 
-[Start Lesson 1](https://snail-ide.js.org/edu/lessons/1.md)
+[Start Lesson 1](https://ktwnumbermod,github.io/edu/lessons/1.md)
